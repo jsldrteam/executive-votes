@@ -202,7 +202,7 @@ If this executive proposal passes, then the DAO Resolution with hash [`bafkreian
 
 - **Authorization**: [Atlas A.2.11.1.2.3](https://sky-atlas.io/#fcd868db-4a91-4ee0-baf5-1ebd40fc651e)
 
-If this executive proposal passes, the Safe Harbor agreement will be updated to include the 18 added or utilized by this spell and associated Prime spells.
+If this executive proposal passes, the Safe Harbor agreement will be updated to include the 18 contracts added or utilized by this spell and associated Prime spells.
 
 #### Ethereum Mainnet
 
@@ -466,7 +466,7 @@ If this executive proposal passes, then the Osero proxy spell will onboard the T
 
 - Enable the NFAT Prime integration on the Osero Controller by calling `Controller.updateIntegrations(bytes32[] ids)` with:
   - `id`: 0x4e4641545f5052494d455f464143455400000000000000000000000000000000 (bytes32("NFAT_PRIME_FACET"))
-- Set the subscribe [rate limit]([rate limit](https://sky-atlas.io/#8efb0a11-b798-48eb-af19-f65b38f039b5)) for the Test NFAT Facility to the following values:
+- Set the subscribe [rate limit](https://sky-atlas.io/#8efb0a11-b798-48eb-af19-f65b38f039b5) for the Test NFAT Facility to the following values:
   - `maxAmount`: **5 million USDS**
   - `slope`: **1 million USDS/day**
 - Set the withdraw rate limit for the Test NFAT Facility to:
