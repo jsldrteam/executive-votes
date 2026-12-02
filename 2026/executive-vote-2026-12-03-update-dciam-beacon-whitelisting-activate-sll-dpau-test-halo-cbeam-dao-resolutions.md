@@ -1,13 +1,13 @@
 ---
-title: Template - [Executive Vote] DC-IAM Parameter Updates, Delayed Upgrade Penalty Increase, WBTC Liquidation Incentive Decrease, Grove Funding Transfer, Facet Whitelisting, Spark Liquidity Layer DPAU Facet Whitelist and cBEAM Activation, cBEAM Activation for Test Halo DPAU, DAO Resolutions, Update Safe Harbor Agreement, Test Halo and Prime Proxy Spells - December 3, 2026
-summary: Increase DC-IAM parameters for Osero, increase the MKR-SKY Delayed Upgrade Penalty, decrease WBTC liquidation kick incentives, execute a funding transfer for Grove, whitelist NFATPrimeFacet and NFATHaloFacet on the Sky Beacon, register SwapAssetFacet and activate the cBEAM for the Spark SLL DPAU, activate the cBEAM for the Test Halo DPAU, approve two DAO Resolutions, update the Safe Harbor Agreement, whitelist proxy spells for Test Halo, Spark and Osero.
+title: Template - [Executive Vote] DC-IAM Parameter Updates, Delayed Upgrade Penalty Increase, WBTC Liquidation Incentive Decrease, Grove Funding Transfer, Facet Whitelisting, Spark Liquidity Layer DPAU Facet Whitelist and cBEAM Activation, cBEAM Activation for Test Halo DPAU, DAO Resolutions, Update Safe Harbor Agreement, Test Halo and Prime Agent Proxy Spells - December 3, 2026
+summary: Increase DC-IAM parameters for Osero, increase the MKR-SKY Delayed Upgrade Penalty, decrease WBTC liquidation kick incentives, execute a funding transfer for Grove, whitelist NFATPrimeFacet and NFATHaloFacet on the Sky Beacon, register SwapAssetFacet and activate the cBEAM for the Spark SLL DPAU, activate the cBEAM for the Test Halo DPAU, approve two DAO Resolutions, update the Safe Harbor Agreement, whitelist proxy spells for Test Halo, Spark, and Osero.
 date: 2026-12-03T00:00:00.000Z
 address: "$spell_address"
 ---
 
-# [Executive Proposal] DC-IAM Parameter Updates, Delayed Upgrade Penalty Increase, WBTC Liquidation Incentive Decrease, Grove Funding Transfer, Facet Whitelisting, Spark Liquidity Layer DPAU Facet Whitelist and cBEAM Activation, cBEAM Activation for Test Halo DPAU, DAO Resolutions, Update Safe Harbor Agreement, Test Halo and Prime Proxy Spells - December 3, 2026
+# [Executive Proposal] DC-IAM Parameter Updates, Delayed Upgrade Penalty Increase, WBTC Liquidation Incentive Decrease, Grove Funding Transfer, Facet Whitelisting, Spark Liquidity Layer DPAU Facet Whitelist and cBEAM Activation, cBEAM Activation for Test Halo DPAU, DAO Resolutions, Update Safe Harbor Agreement, Test Halo and Prime Agent Proxy Spells - December 3, 2026
 
-The Core Facilitators, Sidestream, and Dewiz have placed an executive proposal into the voting system. SKY holders should vote for this proposal if they support the following alterations to the Sky Protocol.
+The Core Facilitator, Sidestream, and Dewiz have placed an executive proposal into the voting system. SKY holders should vote for this proposal if they support the following alterations to the Sky Protocol.
 
 If you are new to voting in the Sky Protocol, please see the [voting guide](https://manual.makerdao.com/governance/voting-in-makerdao/on-chain-governance) to learn how voting works.
 
@@ -27,7 +27,7 @@ If this executive proposal passes, the following **actions** will occur within t
 - A DAO Resolution to appoint Fortification Foundation as supervisor of RWAF will be approved.
 - A DAO Resolution to appoint Fortification Foundation as supervisor of TACO will be approved.
 - The Safe Harbor Agreement will be updated.
-- A Test Halo proxy spell, and proxy spells for Spark and Osero will be whitelisted in their respective StarGuard modules.
+- A Test Halo proxy spell and proxy spells for Spark and Osero will be whitelisted in their respective StarGuard modules.
 
 **Voting for this executive proposal will place your SKY in support of the actions outlined above.**
 
@@ -48,8 +48,8 @@ If this executive proposal does not pass within 30 days, then it will expire and
 
 If this executive proposal passes, then the following DC-IAM parameters will apply to `ALLOCATOR-PRYSM-A`:
 
-- Increase the [Maximum Debt Ceiling (`line`)](https://sky-atlas.io/#6ba18f25-dae8-4fa5-929e-3c7071b70107) by 400 million USDS from 100 million USDS to **500 million USDS**.
-- Increase the [Target Available Debt (`gap`)](https://sky-atlas.io/#07353080-4346-4ffd-bfc8-913cac78776a) by 135 million USDS from 15 million USDS to **150 million USDS**.
+- Increase the [Maximum Debt Ceiling (`line`)](https://sky-atlas.io/#6ba18f25-dae8-4fa5-929e-3c7071b70107) by 400 million USDS, from 100 million USDS to **500 million USDS**.
+- Increase the [Target Available Debt (`gap`)](https://sky-atlas.io/#07353080-4346-4ffd-bfc8-913cac78776a) by 135 million USDS, from 15 million USDS to **150 million USDS**.
 - Leave the [Ceiling Increase Cooldown (`ttl`)](https://sky-atlas.io/#a5ae79ad-9460-41a3-8dbf-65605f54b79b) unchanged at **86,400 seconds (24 hours)**.
 
 ### Increase the MKR-SKY Delayed Upgrade Penalty
@@ -57,9 +57,7 @@ If this executive proposal passes, then the following DC-IAM parameters will app
 - **Authorization**: [Sky Atlas](https://sky-atlas.io/#ec820ddb-5d12-43d8-81b7-a7602a70332a)
 - **Proposal**: [Forum Proposal](https://forum.skyeco.com/t/delayed-migration-penalty-update-december-3rd-spell/28537)
 
-If this executive proposal passes, then the [MKR to SKY Upgrade Penalty](https://sky-atlas.io/#ec820ddb-5d12-43d8-81b7-a7602a70332a) will be increased as follows:
-
-- Increase the MKR to SKY Upgrade Penalty by 1 percentage point from 5% to **6%**.
+If this executive proposal passes, then the [MKR to SKY Delayed Upgrade Penalty](https://sky-atlas.io/#ec820ddb-5d12-43d8-81b7-a7602a70332a) will be increased by 1 percentage point from 5% to **6%**.
 
 ### Set WBTC Liquidation Incentives to 0
 
@@ -91,7 +89,9 @@ If this executive proposal passes, then liquidation `kick` incentives for the WB
 If this executive proposal passes, then [`SUBPROXY_METHODS`](https://etherscan.io/address/0x5162489F4FEa651b76c75193387d08aAAC9CB52C) will be used to execute the following transfer:
 
 - Transfer **5 million USDS** from [`GROVE_SUBPROXY`](https://etherscan.io/address/0x1369f7b2b38c76B6478c0f0E66D94923421891Ba) to Grove Foundation at [0xE3EC4CC359E68c9dCE15Bf667b1aD37Df54a5a42](https://etherscan.io/address/0xE3EC4CC359E68c9dCE15Bf667b1aD37Df54a5a42).
-This transfer will facilitate the [Strategic Investment outlined in the Grove Artifact](https://forum.skyeco.com/t/grove-artifact-edit-proposal-strategic-investment-in-sky-tokens/28552), including the temporary use of Grove's Genesis Capital, as specified in the linked Bootstrapping Atlas Edit Proposal.
+- 
+
+This transfer will facilitate the [Strategic Investment outlined in the Grove Artifact](https://forum.skyeco.com/t/grove-artifact-edit-proposal-strategic-investment-in-sky-tokens/28552), including the temporary use of Grove's Genesis Capital, as specified in the linked [Bootstrapping Atlas Edit Proposal](https://forum.skyeco.com/t/bootstrapping-governance-poll-december-1-2026-temporary-use-of-genesis-capital-by-grove/28555).
 
 ### Whitelist NFATPrimeFacet and NFATHaloFacet on Sky Beacon
 
@@ -126,7 +126,7 @@ If this executive proposal passes, then SwapAssetFacet will be whitelisted on th
 Call [BeaconConfig.setSwapAssetIntegration](https://github.com/sky-ecosystem/diamond-pau/blob/b0b7efd0d56f83b4543381750283fb77c718d3e5/src/libraries/BeaconConfig.sol#L1824-L1831) with the following arguments:
 
 - `beacon`: PAU_BEACON ([0x829dC2b7E94B1954F0764E573f2E0d45Afa28199](https://etherscan.io/address/0x829dC2b7E94B1954F0764E573f2E0d45Afa28199))
-- `facet`: [0x68A6f3b1d189d00A226A8C710B45a4bb93A74B79](https://etherscan.io/address/0x68A6f3b1d189d00A226A8C710B45a4bb93A74B79)
+- `facet`: SWAP_ASSET_FACET [0x68A6f3b1d189d00A226A8C710B45a4bb93A74B79](https://etherscan.io/address/0x68A6f3b1d189d00A226A8C710B45a4bb93A74B79)
 
 #### Activate cBEAM for Spark's Ethereum SLL DPAU
 
@@ -146,7 +146,7 @@ Call [BeaconConfig.setSwapAssetIntegration](https://github.com/sky-ecosystem/dia
   - `data`: ABI-encoded removeIntegrations(bytes32[]) with `SWAP_ASSET_FACET` as the sole integration ID
   - `controller`: [0x27d6e586b81ec506B620D80Dfd59eB810dC1e988](https://etherscan.io/address/0x27d6e586b81ec506B620D80Dfd59eB810dC1e988)
 
-#### Configure the initial USDS-to-USDT swap rate limit in PAS
+#### Configure the Initial USDS-to-USDT Swap Rate Limit in PAS
 
 Call [PAS_STATE.addInitRateLimits](https://github.com/sky-ecosystem/pas/blob/5263f26010d6543c7a95b3b2a94533e456af1911/src/BeamState.sol#L249-L252) with the following arguments:
 
@@ -155,7 +155,7 @@ Call [PAS_STATE.addInitRateLimits](https://github.com/sky-ecosystem/pas/blob/526
 - `maxAmount`: **10 million USDS**
 - `slope`: **200 million USDS per day**
 
-#### Configure the initial USDT-to-USDS swap rate limit in PAS
+#### Configure the Initial USDT-to-USDS Swap Rate Limit in PAS
 
 Call [PAS_STATE.addInitRateLimits](https://github.com/sky-ecosystem/pas/blob/5263f26010d6543c7a95b3b2a94533e456af1911/src/BeamState.sol#L249-L252) with the following arguments:
 
@@ -202,7 +202,7 @@ If this executive proposal passes, then the DAO Resolution with hash [`bafkreian
 
 - **Authorization**: [Atlas A.2.11.1.2.3](https://sky-atlas.io/#fcd868db-4a91-4ee0-baf5-1ebd40fc651e)
 
-If this executive proposal passes, the Safe Harbor agreement will be updated to include the 18 contracts added or utilized by this spell and associated Prime spells.
+If this executive proposal passes, the Safe Harbor Agreement will be updated to include the 18 contracts added or utilized by this spell and associated Prime spells.
 
 #### Ethereum Mainnet
 
@@ -247,64 +247,64 @@ If this executive proposal passes, then the Test Halo proxy spell will initializ
 
 Call [PAUInit.init](https://github.com/sky-ecosystem/diamond-pau/blob/b0b7efd0d56f83b4543381750283fb77c718d3e5/deploy/PAUInit.sol#L89) with:
 
-- `inst.accessControls` = [0x241c83227a30D5C28Ab8641F99B2708ffb8B11e7](https://etherscan.io/address/0x241c83227a30D5C28Ab8641F99B2708ffb8B11e7) (Test Halo AccessControls)
-- `inst.almProxy` = [0xBEE5C2E8436e9834e6890A528E5B294D93b2Eec7](https://etherscan.io/address/0xBEE5C2E8436e9834e6890A528E5B294D93b2Eec7) (Test Halo ALMProxy)
-- `inst.beacon` = [0x829dC2b7E94B1954F0764E573f2E0d45Afa28199](https://etherscan.io/address/0x829dC2b7E94B1954F0764E573f2E0d45Afa28199) (Sky PAU Beacon).
-- `inst.controller` = [0x37F628D95ceC5aDA038A1cca734573dbcb79d1cB](https://etherscan.io/address/0x37F628D95ceC5aDA038A1cca734573dbcb79d1cB) (Test Halo Controller)
-- `inst.rateLimits` = [0x372d6D3f411039B2341203EAB3CCC89D799aC0AE](https://etherscan.io/address/0x372d6D3f411039B2341203EAB3CCC89D799aC0AE) (Test Halo RateLimits)
-- `integrationIds` = [bytes32("NFAT_HALO_FACET")]
+- `inst.accessControls`: [0x241c83227a30D5C28Ab8641F99B2708ffb8B11e7](https://etherscan.io/address/0x241c83227a30D5C28Ab8641F99B2708ffb8B11e7) (Test Halo AccessControls)
+- `inst.almProxy`: [0xBEE5C2E8436e9834e6890A528E5B294D93b2Eec7](https://etherscan.io/address/0xBEE5C2E8436e9834e6890A528E5B294D93b2Eec7) (Test Halo ALMProxy)
+- `inst.beacon`: [0x829dC2b7E94B1954F0764E573f2E0d45Afa28199](https://etherscan.io/address/0x829dC2b7E94B1954F0764E573f2E0d45Afa28199) (Sky PAU Beacon)
+- `inst.controller`: [0x37F628D95ceC5aDA038A1cca734573dbcb79d1cB](https://etherscan.io/address/0x37F628D95ceC5aDA038A1cca734573dbcb79d1cB) (Test Halo Controller)
+- `inst.rateLimits`: [0x372d6D3f411039B2341203EAB3CCC89D799aC0AE](https://etherscan.io/address/0x372d6D3f411039B2341203EAB3CCC89D799aC0AE) (Test Halo RateLimits)
+- `integrationIds`: [bytes32("NFAT_HALO_FACET")]
 
 ###### Initialize and Authorize the Test Halo AdministeredAgent
 
 - Call [AdministeredAgentInit.init](https://github.com/sky-ecosystem/pau-administered-agent/blob/6d096227873fbf8a854ca816973fde9378681c6d/deploy/AdministeredAgentInit.sol#L62) with:
-  - `agent` = [0x1BbfC98a7d11E007CFA4119f8014Df42A4D55577](https://etherscan.io/address/0x1BbfC98a7d11E007CFA4119f8014Df42A4D55577) (Test Halo AdministeredAgent)
-  - `p.admins` = [] (no additional admins)
-  - `p.actors` = [0xfc6C70F76143565989385aB6B7F5acFa351c04e5](https://etherscan.io/address/0xfc6C70F76143565989385aB6B7F5acFa351c04e5) (ALM Relayer Safe)
-  - `p.grantors` = []
-  - `p.revokers` = [0xAc18FBCA42aC8cE3A22a5B057c88A877AAB38DFd](https://etherscan.io/address/0xAc18FBCA42aC8cE3A22a5B057c88A877AAB38DFd) (ALM Freezer Safe)
+  - `agent`: [0x1BbfC98a7d11E007CFA4119f8014Df42A4D55577](https://etherscan.io/address/0x1BbfC98a7d11E007CFA4119f8014Df42A4D55577) (Test Halo AdministeredAgent)
+  - `p.admins`: [] (no additional admins)
+  - `p.actors`: [0xfc6C70F76143565989385aB6B7F5acFa351c04e5](https://etherscan.io/address/0xfc6C70F76143565989385aB6B7F5acFa351c04e5) (ALM Relayer Safe)
+  - `p.grantors`: []
+  - `p.revokers`: [0xAc18FBCA42aC8cE3A22a5B057c88A877AAB38DFd](https://etherscan.io/address/0xAc18FBCA42aC8cE3A22a5B057c88A877AAB38DFd) (ALM Freezer Safe)
 - Call [PAUInit.addAllocator](https://github.com/sky-ecosystem/diamond-pau/blob/b0b7efd0d56f83b4543381750283fb77c718d3e5/deploy/PAUInit.sol#L174) to grant `ALLOCATOR_ROLE` on Test Halo AccessControls with:
-  - `inst` = the PAUInstance from step 1
-  - `agent` = [0x1BbfC98a7d11E007CFA4119f8014Df42A4D55577](https://etherscan.io/address/0x1BbfC98a7d11E007CFA4119f8014Df42A4D55577) (Test Halo AdministeredAgent)
+  - `inst`: the newly initialized PAU
+  - `agent`: [0x1BbfC98a7d11E007CFA4119f8014Df42A4D55577](https://etherscan.io/address/0x1BbfC98a7d11E007CFA4119f8014Df42A4D55577) (Test Halo AdministeredAgent)
 
 ###### Configure Test Halo Issuance and Repayment
 
 - Call [nfatHalo_setMaxAnnualGrowthRate(facility, maxAnnualGrowthRate)](https://github.com/sky-ecosystem/diamond-pau/blob/b0b7efd0d56f83b4543381750283fb77c718d3e5/src/facets/nfat-halo/INFATHaloController.sol#L8) on Test Halo Controller at [0x37F628D95ceC5aDA038A1cca734573dbcb79d1cB](https://etherscan.io/address/0x37F628D95ceC5aDA038A1cca734573dbcb79d1cB) with:
-  - `facility` = [0x02Cb9629B0806b11202C59433eCe4e664C521128](https://etherscan.io/address/0x02Cb9629B0806b11202C59433eCe4e664C521128) (Test NFAT Facility)
-  - `maxAnnualGrowthRate` = **0.2e18 WAD** (20%)
+  - `facility`: [0x02Cb9629B0806b11202C59433eCe4e664C521128](https://etherscan.io/address/0x02Cb9629B0806b11202C59433eCe4e664C521128) (Test NFAT Facility)
+  - `maxAnnualGrowthRate`: **0.2e18 WAD** (20%)
 - Call [setRateLimitData(key, maxAmount, slope)](https://github.com/sky-ecosystem/diamond-pau/blob/b0b7efd0d56f83b4543381750283fb77c718d3e5/src/RateLimits.sol#L62) on Test Halo RateLimits at [0x372d6D3f411039B2341203EAB3CCC89D799aC0AE](https://etherscan.io/address/0x372d6D3f411039B2341203EAB3CCC89D799aC0AE) for NFAT issuance with:
-  - `key` = `0x1b3adcdc77e43fd4c06a965d4563cdb2e9c758e7c3320092a9be7313f33a48c7`
-  - [`maxAmount`](https://sky-atlas.io/#8b5f1ffd-9dfd-4aa0-8fc2-638a79d9fadb) = **5_000_000e18** (5,000,000 USDS)
-  - [`slope`](https://sky-atlas.io/#ae8674bc-44ac-4b95-b5df-c6322a1d6e9a) = **1,000,000 USDS / 1 day**
+  - `key`: `0x1b3adcdc77e43fd4c06a965d4563cdb2e9c758e7c3320092a9be7313f33a48c7`
+  - [`maxAmount`](https://sky-atlas.io/#8b5f1ffd-9dfd-4aa0-8fc2-638a79d9fadb): **5_000_000e18** (5,000,000 USDS)
+  - [`slope`](https://sky-atlas.io/#ae8674bc-44ac-4b95-b5df-c6322a1d6e9a): **1,000,000 USDS / 1 day**
   - Key getter [`nfatHalo_getIssueRateLimitKey(facility, to)`](https://github.com/sky-ecosystem/diamond-pau/blob/b0b7efd0d56f83b4543381750283fb77c718d3e5/src/facets/nfat-halo/INFATHaloController.sol#L39) on the Test Halo Controller with:
-    - `facility` = [0x02Cb9629B0806b11202C59433eCe4e664C521128](https://etherscan.io/address/0x02Cb9629B0806b11202C59433eCe4e664C521128) (Test NFAT Facility)
-    - `to` = [0x6d370e359e9cbd0Fd35Bb38fAF705D84238CB884](https://etherscan.io/address/0x6d370e359e9cbd0Fd35Bb38fAF705D84238CB884) (Osero ALMProxy)
+    - `facility`: [0x02Cb9629B0806b11202C59433eCe4e664C521128](https://etherscan.io/address/0x02Cb9629B0806b11202C59433eCe4e664C521128) (Test NFAT Facility)
+    - `to`: [0x6d370e359e9cbd0Fd35Bb38fAF705D84238CB884](https://etherscan.io/address/0x6d370e359e9cbd0Fd35Bb38fAF705D84238CB884) (Osero ALMProxy)
 - Call [setRateLimitData(key, maxAmount, slope)](https://github.com/sky-ecosystem/diamond-pau/blob/b0b7efd0d56f83b4543381750283fb77c718d3e5/src/RateLimits.sol#L62) on Test Halo RateLimits at [0x372d6D3f411039B2341203EAB3CCC89D799aC0AE](https://etherscan.io/address/0x372d6D3f411039B2341203EAB3CCC89D799aC0AE) for USDS principal repayment with:
-  - `key` = `0x52fd2c3f2939dbfc437a1bfc33c0ec043b8e0b62ddd3ca514f8d571a9b8d784e`
-  - [`maxAmount`](https://sky-atlas.io/#8b5f1ffd-9dfd-4aa0-8fc2-638a79d9fadb) = **50_000_000e18** (50,000,000 USDS)
-  - [`slope`](https://sky-atlas.io/#ae8674bc-44ac-4b95-b5df-c6322a1d6e9a) = **50,000,000 USDS / 1 day**
-  - Key getter [`nfatHalo_getRepayPrincipalRateLimitKey(facility, gem)`](https://github.com/sky-ecosystem/diamond-pau/blob/b0b7efd0d56f83b4543381750283fb77c718d3e5/src/facets/nfat-halo/INFATHaloController.sol#L49) on the Test Halo Controller.
-    - `facility` = [0x02Cb9629B0806b11202C59433eCe4e664C521128](https://etherscan.io/address/0x02Cb9629B0806b11202C59433eCe4e664C521128) (Test NFAT Facility)
-    - `gem` = [0xdC035D45d973E3EC169d2276DDab16f1e407384F](https://etherscan.io/address/0xdC035D45d973E3EC169d2276DDab16f1e407384F) (USDS)
+  - `key`: `0x52fd2c3f2939dbfc437a1bfc33c0ec043b8e0b62ddd3ca514f8d571a9b8d784e`
+  - [`maxAmount`](https://sky-atlas.io/#8b5f1ffd-9dfd-4aa0-8fc2-638a79d9fadb): **50_000_000e18** (50,000,000 USDS)
+  - [`slope`](https://sky-atlas.io/#ae8674bc-44ac-4b95-b5df-c6322a1d6e9a): **50,000,000 USDS / 1 day**
+  - Key getter [`nfatHalo_getRepayPrincipalRateLimitKey(facility, gem)`](https://github.com/sky-ecosystem/diamond-pau/blob/b0b7efd0d56f83b4543381750283fb77c718d3e5/src/facets/nfat-halo/INFATHaloController.sol#L49) on the Test Halo Controller with:
+    - `facility`: [0x02Cb9629B0806b11202C59433eCe4e664C521128](https://etherscan.io/address/0x02Cb9629B0806b11202C59433eCe4e664C521128) (Test NFAT Facility)
+    - `gem`: [0xdC035D45d973E3EC169d2276DDab16f1e407384F](https://etherscan.io/address/0xdC035D45d973E3EC169d2276DDab16f1e407384F) (USDS)
 - Call [setRateLimitData(key, maxAmount, slope)](https://github.com/sky-ecosystem/diamond-pau/blob/b0b7efd0d56f83b4543381750283fb77c718d3e5/src/RateLimits.sol#L62) on Test Halo RateLimits at [0x372d6D3f411039B2341203EAB3CCC89D799aC0AE](https://etherscan.io/address/0x372d6D3f411039B2341203EAB3CCC89D799aC0AE) for USDS interest repayment with:
-  - `key` = `0x4e9d99704b5f09052f571cd68857ba0c4a95f8d7549e01d1615a741ca0b49ad0`
-  - [`maxAmount`](https://sky-atlas.io/#8b5f1ffd-9dfd-4aa0-8fc2-638a79d9fadb) = **1_000_000e18** (1,000,000 USDS)
-  - [`slope`](https://sky-atlas.io/#ae8674bc-44ac-4b95-b5df-c6322a1d6e9a) = **1,000,000 USDS / 1 day**
+  - `key`: `0x4e9d99704b5f09052f571cd68857ba0c4a95f8d7549e01d1615a741ca0b49ad0`
+  - [`maxAmount`](https://sky-atlas.io/#8b5f1ffd-9dfd-4aa0-8fc2-638a79d9fadb): **1_000_000e18** (1,000,000 USDS)
+  - [`slope`](https://sky-atlas.io/#ae8674bc-44ac-4b95-b5df-c6322a1d6e9a): **1,000,000 USDS / 1 day**
   - Key getter [`nfatHalo_getRepayInterestRateLimitKey(facility, gem)`](https://github.com/sky-ecosystem/diamond-pau/blob/b0b7efd0d56f83b4543381750283fb77c718d3e5/src/facets/nfat-halo/INFATHaloController.sol#L44) on the Test Halo Controller with:
-    - `facility` = [0x02Cb9629B0806b11202C59433eCe4e664C521128](https://etherscan.io/address/0x02Cb9629B0806b11202C59433eCe4e664C521128) (Test NFAT Facility)
-    - `gem` = [0xdC035D45d973E3EC169d2276DDab16f1e407384F](https://etherscan.io/address/0xdC035D45d973E3EC169d2276DDab16f1e407384F) (USDS)
+    - `facility`: [0x02Cb9629B0806b11202C59433eCe4e664C521128](https://etherscan.io/address/0x02Cb9629B0806b11202C59433eCe4e664C521128) (Test NFAT Facility)
+    - `gem`: [0xdC035D45d973E3EC169d2276DDab16f1e407384F](https://etherscan.io/address/0xdC035D45d973E3EC169d2276DDab16f1e407384F) (USDS)
 
 ###### Initialize the Test NFAT Facility
 
 Call [NFATInit.init](https://github.com/sky-ecosystem/nfat/blob/fa089fe0507fdc2c369562ae0d6ee262fb128a0e/deploy/NFATInit.sol#L45) with:
 
-- `facility_` = [0x02Cb9629B0806b11202C59433eCe4e664C521128](https://etherscan.io/address/0x02Cb9629B0806b11202C59433eCe4e664C521128) (Test NFAT Facility)
-- `cfg.gem` = [0xdC035D45d973E3EC169d2276DDab16f1e407384F](https://etherscan.io/address/0xdC035D45d973E3EC169d2276DDab16f1e407384F) (USDS)
-- `cfg.name` = "Pilot Test Allocation"
-- `cfg.symbol` = "$PTA"
-- `cfg.almProxy` = [0xBEE5C2E8436e9834e6890A528E5B294D93b2Eec7](https://etherscan.io/address/0xBEE5C2E8436e9834e6890A528E5B294D93b2Eec7) (Test Halo ALMProxy)
-- `cfg.identityNetwork` = address(0)
-- `cfg.baseURI` = ""
-- `cfg.freezers` = [0xAc18FBCA42aC8cE3A22a5B057c88A877AAB38DFd](https://etherscan.io/address/0xAc18FBCA42aC8cE3A22a5B057c88A877AAB38DFd) (ALM Freezer Safe)
+- `facility_`: [0x02Cb9629B0806b11202C59433eCe4e664C521128](https://etherscan.io/address/0x02Cb9629B0806b11202C59433eCe4e664C521128) (Test NFAT Facility)
+- `cfg.gem`: [0xdC035D45d973E3EC169d2276DDab16f1e407384F](https://etherscan.io/address/0xdC035D45d973E3EC169d2276DDab16f1e407384F) (USDS)
+- `cfg.name`: "Pilot Test Allocation"
+- `cfg.symbol`: "$PTA"
+- `cfg.almProxy`: [0xBEE5C2E8436e9834e6890A528E5B294D93b2Eec7](https://etherscan.io/address/0xBEE5C2E8436e9834e6890A528E5B294D93b2Eec7) (Test Halo ALMProxy)
+- `cfg.identityNetwork`: address(0)
+- `cfg.baseURI`: ""
+- `cfg.freezers`: [0xAc18FBCA42aC8cE3A22a5B057c88A877AAB38DFd](https://etherscan.io/address/0xAc18FBCA42aC8cE3A22a5B057c88A877AAB38DFd) (ALM Freezer Safe)
 
 ###### Authorize the PAS Configurator
 
@@ -324,7 +324,7 @@ If this executive proposal passes, then the Osero proxy spell with address [`0x2
 
 The Pull Request for the Spark proxy spell can be viewed [here](https://github.com/sparkdotfi/spark-spells/pull/213).
 
-##### [Ethereum] Spark Savings - Segregate Spark Savings USDT (spUSDT) from the Spark Liquidity Layer to its own Diamond PAU
+##### [Ethereum] Spark Savings - Segregate Spark Savings USDT (spUSDT) from the Spark Liquidity Layer to Its Own Diamond PAU
 
 - **Authorization**: [Spark Snapshot Poll](https://snapshot.org/#/s:sparkfi.eth/proposal/0x3cbcaa49797502d27203d7c9c07091a20949a50ec98413440cd40a2de9e8eaf2)
 - **Proposal**: [Prime Technical Scope](https://forum.skyeco.com/t/december-3-2026-proposed-changes-to-spark-for-upcoming-spell/28472)
@@ -354,7 +354,7 @@ If this executive proposal passes, then the Spark proxy spell will move spUSDT i
   - `Ethereum.ALM_PROXY.revokeRole(CONTROLLER, SPARK_PROXY)`
   - The amount is read in the payload at execution
 
-##### [Arbitrum] Spark Savings - Segregate Spark Savings USDT (spUSDT) from the Spark Liquidity Layer to its own Diamond PAU
+##### [Arbitrum] Spark Savings - Segregate Spark Savings USDT (spUSDT) from the Spark Liquidity Layer to Its Own Diamond PAU
 
 - **Authorization**: [Spark Snapshot Poll](https://snapshot.org/#/s:sparkfi.eth/proposal/0x288d28415e2528df44c1fe7fecc4df6a44c839b0f62045a62aaee35281495f20)
 - **Proposal**: [Prime Technical Scope](https://forum.skyeco.com/t/december-3-2026-proposed-changes-to-spark-for-upcoming-spell/28472)
@@ -375,7 +375,7 @@ If this executive proposal passes, then the Spark proxy spell will move spUSDT o
   - `removeActor(Arbitrum.ALM_RELAYER_MULTISIG)`
   - `removeActor(Arbitrum.PLANNER_WALLET)`
 
-##### [X Layer] Spark Savings - Point spUSDT's LayerZero route to Ethereum at the Ethereum spUSDT DPAU
+##### [X Layer] Spark Savings - Point spUSDT's LayerZero Route to Ethereum at the Ethereum spUSDT DPAU
 
 - **Authorization**: [Spark Snapshot Poll](https://snapshot.org/#/s:sparkfi.eth/proposal/0x097831cb52e6a9287a0d9f47b21de99b194d0846320585f7f29d4a35a2dd29a1)
 - **Proposal**: [Prime Technical Scope](https://forum.skyeco.com/t/december-3-2026-proposed-changes-to-spark-for-upcoming-spell/28472)
@@ -384,7 +384,7 @@ If this executive proposal passes, then the Spark proxy spell will point spUSDT'
 
 - Set LayerZero recipient by calling `XLayer.ALM_CONTROLLER.setLayerZeroRecipient(30101, bytes32(uint256(uint160(Ethereum spUSDT PAU ALM Proxy))))`, from the Ethereum Spark Liquidity Layer ALM Proxy
 
-##### [Ethereum] SparkLend - Claim Accrued SparkLend Reserves and Route them to the Spark Liquidity Layer and the Spark Operations Multisig
+##### [Ethereum] SparkLend - Claim Accrued SparkLend Reserves and Route Them to the Spark Liquidity Layer and the Spark Operations Multisig
 
 - **Authorization**: [Sky Atlas](https://sky-atlas.io/#ea73f176-0b94-4e93-b1ee-ca498ac5a6c6)
 - **Proposal**: [Prime Technical Scope](https://forum.skyeco.com/t/december-3-2026-proposed-changes-to-spark-for-upcoming-spell/28472)
@@ -408,7 +408,7 @@ If this executive proposal passes, then the Spark proxy spell will increase the 
 - `maxAmount`: **25 million USDC**
 - `slope`: **100 million USDC per day**
 
-##### [Ethereum] Spark Liquidity Layer - Add a Diamond PAU Controller with Swap Asset Facet to the Spark Liquidity Layer ALM Proxy
+##### [Ethereum] Spark Liquidity Layer - Add a Diamond PAU Controller With Swap Asset Facet to the Spark Liquidity Layer ALM Proxy
 
 - **Authorization**: [Spark Snapshot Poll](https://snapshot.org/#/s:sparkfi.eth/proposal/0xe06fa91d24ed8062f5295073697c01613020b4d4eeb36c0f6c995530a94c5206)
 - **Proposal**: [Prime Technical Scope](https://forum.skyeco.com/t/december-3-2026-proposed-changes-to-spark-for-upcoming-spell/28472)
@@ -423,7 +423,7 @@ If this executive proposal passes, then the Spark proxy spell will add a new DPA
 
 ##### [Ethereum] Spark Treasury - Fund a Spark Assets Foundation Strategic Investment
 
-- **Authorization**: [Spark Snapshot Poll](https://snapshot.box/#/s:sparkfi.eth/proposal/0x54da1c4607e67aac0b74bc8b1f9f510d832e14a56c50a0432cb755151f790dec)
+- **Authorization**: [Spark Snapshot Poll](https://snapshot.box/#/s:sparkfi.eth/proposal/0x54da1c4607e67aac0b74bc8b1f9f510d832e14a56c50a0432cb755151f790dec), [SAEP26](https://snapshot.org/#/s:sparkfi.eth/proposal/0x83e26b8f0389e5584618587148036103c03ca166bbbcaf6aae0eb54cf5a5bf89)
 - **Proposal**: [Prime Technical Scope](https://forum.skyeco.com/t/december-3-2026-proposed-changes-to-spark-for-upcoming-spell/28472/9)
 
 If this executive proposal passes, then the Spark proxy spell will transfer **5 million USDS** from the [Spark SubProxy](https://etherscan.io/address/0x3300f198988e4C9C63F75dF86De36421f06af8c4) to the [Spark Long-Term Treasury Multisig](https://etherscan.io/address/0x46dce51a3f4cbEa91F3A1BBD48Ca5079397d5847) to fund a Spark Assets Foundation strategic investment.
@@ -437,14 +437,15 @@ If this executive proposal passes, then the Spark proxy spell will increase the 
 
 - Raise the spUSDT PAU LayerZero limit to X Layer by calling:
   - `SPUSDT_PAU_RATE_LIMITS.setRateLimitData(getTransferRateLimitKey(Ethereum.USDT_OFT, USDT_OFT.peers(30274), 30274, USDT), 10_000_000e6, 100_000_000e6 / 1 days)`
-    - 10,000,000 USDT maximum, 100,000,000 USDT per day (slope 1,157,407,407 per second)
+    - `maxAmount`: **10,000,000 USDT**
+    - `slope`: **100,000,000 USDT per day** (1,157,407,407 per second)
     - Key `0x3588d8d5b032013d7ec8b1270acc68c8ec5736cd4319fb235cb206abd62c7dcf`, with peers(`30274`) the [X Layer USDT0 OFT adapter](https://www.oklink.com/xlayer/address/0x94BCCa6bdfd6A61817Ab0E960bFedE4984505554)
 
 #### Osero Proxy Spell
 
 The Pull Request for the Osero proxy spell can be viewed [here](https://github.com/osero-io/osero-spells/pull/10).
 
-##### [Ethereum] Enable USDS transfers to the Test NFAT Facility ALM Proxy
+##### [Ethereum] Enable USDS Transfers to the Test NFAT Facility ALM Proxy
 
 - **Authorization**: [Governance Poll ID 1659](https://vote.sky.money/polling/QmcSj3Aa)
 - **Proposal**: [Prime Technical Scope](https://forum.skyeco.com/t/december-3-2026-proposed-changes-to-osero-for-upcoming-spell/28433)
@@ -455,7 +456,7 @@ If this executive proposal passes, then the Osero proxy spell will enable USDS t
   - `id`: 0x5452414e534645525f41535345545f4641434554000000000000000000000000 (bytes32("TRANSFER_ASSET_FACET"))
 - Set the USDS transfer [rate limit](https://sky-atlas.io/#8efb0a11-b798-48eb-af19-f65b38f039b5) to the Test NFAT Facility ALM Proxy to the following values:
   - `maxAmount`: **1 million USDS**
-  - `slope`: **1 million USDS/day**
+  - `slope`: **1 million USDS per day**
 
 ##### [Ethereum] Onboard the Test NFAT Facility
 
@@ -468,7 +469,7 @@ If this executive proposal passes, then the Osero proxy spell will onboard the T
   - `id`: 0x4e4641545f5052494d455f464143455400000000000000000000000000000000 (bytes32("NFAT_PRIME_FACET"))
 - Set the subscribe [rate limit](https://sky-atlas.io/#8efb0a11-b798-48eb-af19-f65b38f039b5) for the Test NFAT Facility to the following values:
   - `maxAmount`: **5 million USDS**
-  - `slope`: **1 million USDS/day**
+  - `slope`: **1 million USDS per day**
 - Set the withdraw rate limit for the Test NFAT Facility to:
   - `maxAmount`: **Unlimited**
 - Set the collect rate limit for the Test NFAT Facility to:
