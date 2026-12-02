@@ -27,7 +27,7 @@ If this executive proposal passes, the following **actions** will occur within t
 - A DAO Resolution to appoint Fortification Foundation as supervisor of RWAF will be approved.
 - A DAO Resolution to appoint Fortification Foundation as supervisor of TACO will be approved.
 - The Safe Harbor Agreement will be updated.
-- A Test Halo proxy spell, and proxy spells for Spark and Osero wil be whistelisted in their respective StarGuard modules.
+- A Test Halo proxy spell, and proxy spells for Spark and Osero will be whitelisted in their respective StarGuard modules.
 
 **Voting for this executive proposal will place your SKY in support of the actions outlined above.**
 
@@ -91,6 +91,7 @@ If this executive proposal passes, then liquidation `kick` incentives for the WB
 If this executive proposal passes, then [`SUBPROXY_METHODS`](https://etherscan.io/address/0x5162489F4FEa651b76c75193387d08aAAC9CB52C) will be used to execute the following transfer:
 
 - Transfer **5 million USDS** from [`GROVE_SUBPROXY`](https://etherscan.io/address/0x1369f7b2b38c76B6478c0f0E66D94923421891Ba) to Grove Foundation at [0xE3EC4CC359E68c9dCE15Bf667b1aD37Df54a5a42](https://etherscan.io/address/0xE3EC4CC359E68c9dCE15Bf667b1aD37Df54a5a42).
+This transfer will facilitate the [Strategic Investment outlined in the Grove Artifact](https://forum.skyeco.com/t/grove-artifact-edit-proposal-strategic-investment-in-sky-tokens/28552), including the temporary use of Grove's Genesis Capital, as specified in the linked Bootstrapping Atlas Edit Proposal.
 
 ### Whitelist NFATPrimeFacet and NFATHaloFacet on Sky Beacon
 
@@ -168,7 +169,7 @@ Call [PAS_STATE.addInitRateLimits](https://github.com/sky-ecosystem/pas/blob/526
 - **Authorization**: [Governance Poll ID 1660](https://vote.sky.money/polling/Qmb95zHS)
 - **Proposal**: [Technical Scope](https://forum.skyeco.com/t/technical-scope-for-test-halo-cbeam-activation/28544)
 
-If this executive proposal passes, then the cBEAM for Test Halo's DPAU will be activate through the following actions:
+If this executive proposal passes, then the cBEAM for Test Halo's DPAU will be activated through the following actions:
 
 - Call [PAS_STATE.addCBeam](https://github.com/sky-ecosystem/pas/blob/5263f26010d6543c7a95b3b2a94533e456af1911/src/BeamState.sol#L210-L213) with the following arguments:
   - `cBeam`: [0x5913E9E1E5833Fd942957b094eBbA55743ccf95E](https://etherscan.io/address/0x5913E9E1E5833Fd942957b094eBbA55743ccf95E)
@@ -195,7 +196,7 @@ If this executive proposal passes, then the DAO Resolution with hash [`bafkreidx
 - **Authorization**: [Core Facilitator Approval](https://forum.skyeco.com/t/dao-resolution-taco-foundation-supervisor-changes/28429/2)
 - **Proposal**: [Forum Proposal](https://forum.skyeco.com/t/dao-resolution-taco-foundation-supervisor-changes/28429)
 
-If this executive proposal passes, then the DAO Resolution with has [`bafkreianvb4nd5wohxnhfu23fhnrrekgoozcexvkkdac25pazc27o2ugpe`](https://gateway.pinata.cloud/ipfs/bafkreianvb4nd5wohxnhfu23fhnrrekgoozcexvkkdac25pazc27o2ugpe) will be approved. This will appoint Fortification Foundation as a supervisor of TACO Foundation.
+If this executive proposal passes, then the DAO Resolution with hash [`bafkreianvb4nd5wohxnhfu23fhnrrekgoozcexvkkdac25pazc27o2ugpe`](https://gateway.pinata.cloud/ipfs/bafkreianvb4nd5wohxnhfu23fhnrrekgoozcexvkkdac25pazc27o2ugpe) will be approved. This will appoint Fortification Foundation as a supervisor of TACO Foundation.
 
 ### Safe Harbor Update
 
@@ -240,7 +241,7 @@ The Pull Request for the Test Halo proxy spell can be viewed [here](https://gith
 - **Authorization**: [Governance Poll ID 1660](https://vote.sky.money/polling/Qmb95zHS), [Governance Poll ID 1659](https://vote.sky.money/polling/QmcSj3Aa)
 - **Proposal**: [Technical Scope](https://forum.skyeco.com/t/technical-scope-for-the-test-halo-launch-and-nfat-facility-initialization/28543)
 
-If this executive proposal passes then the Test Halo proxy spell will initialize the deployed Test NFAT Facility and its Diamond PAU on Ethereum mainnet, including the AdministeredAgent, so Test Halo can issue NFATs to Osero and repay principal and test interest through the following actions:
+If this executive proposal passes, then the Test Halo proxy spell will initialize the deployed Test NFAT Facility and its Diamond PAU on Ethereum mainnet, including the AdministeredAgent, so Test Halo can issue NFATs to Osero and repay principal and test interest through the following actions:
 
 ###### Initialize the Diamond PAU
 
@@ -258,9 +259,9 @@ Call [PAUInit.init](https://github.com/sky-ecosystem/diamond-pau/blob/b0b7efd0d5
 - Call [AdministeredAgentInit.init](https://github.com/sky-ecosystem/pau-administered-agent/blob/6d096227873fbf8a854ca816973fde9378681c6d/deploy/AdministeredAgentInit.sol#L62) with:
   - `agent` = [0x1BbfC98a7d11E007CFA4119f8014Df42A4D55577](https://etherscan.io/address/0x1BbfC98a7d11E007CFA4119f8014Df42A4D55577) (Test Halo AdministeredAgent)
   - `p.admins` = [] (no additional admins)
-  - `p.actors` = [0xfc6C70F76143565989385aB6B7F5acFa351c04e5] (ALM Relayer Safe)
+  - `p.actors` = [0xfc6C70F76143565989385aB6B7F5acFa351c04e5](https://etherscan.io/address/0xfc6C70F76143565989385aB6B7F5acFa351c04e5) (ALM Relayer Safe)
   - `p.grantors` = []
-  - `p.revokers` = [0xAc18FBCA42aC8cE3A22a5B057c88A877AAB38DFd] (ALM Freezer Safe)
+  - `p.revokers` = [0xAc18FBCA42aC8cE3A22a5B057c88A877AAB38DFd](https://etherscan.io/address/0xAc18FBCA42aC8cE3A22a5B057c88A877AAB38DFd) (ALM Freezer Safe)
 - Call [PAUInit.addAllocator](https://github.com/sky-ecosystem/diamond-pau/blob/b0b7efd0d56f83b4543381750283fb77c718d3e5/deploy/PAUInit.sol#L174) to grant `ALLOCATOR_ROLE` on Test Halo AccessControls with:
   - `inst` = the PAUInstance from step 1
   - `agent` = [0x1BbfC98a7d11E007CFA4119f8014Df42A4D55577](https://etherscan.io/address/0x1BbfC98a7d11E007CFA4119f8014Df42A4D55577) (Test Halo AdministeredAgent)
@@ -369,7 +370,7 @@ If this executive proposal passes, then the Spark proxy spell will move spUSDT o
   - spUSDT take `0x848f12eb0a19b9a33294615f6ba284a2f74a1d98d218fec1ce52f19e106c9ac2`
   - USDT0 transfer to spUSDT `0xa55538975929472a1a221101825aabfc029a2d978dc641996bb2804531e2b200`
   - USDT0 LayerZero to 30101 `0x23f1cd7ca8ed176a38e51e824f90a46b2fe2bd4257f06fc61ab930ecd67fea64`
-- Make the Arbitrum Spark Planner Administered Agent the only actor on the existing [Arbitrum PAU Administered Agent](https://arbiscan.io/address/) by calling:
+- Make the Arbitrum Spark Planner Administered Agent the only actor on the existing [Arbitrum PAU Administered Agent](https://arbiscan.io/address/0x0745aae633E8318a063D383791bCc0d8C82F46C6) by calling:
   - `addActor(Arbitrum.PLANNER_ADMINISTERED_AGENT)`
   - `removeActor(Arbitrum.ALM_RELAYER_MULTISIG)`
   - `removeActor(Arbitrum.PLANNER_WALLET)`
@@ -425,14 +426,14 @@ If this executive proposal passes, then the Spark proxy spell will add a new DPA
 - **Authorization**: [Spark Snapshot Poll](https://snapshot.box/#/s:sparkfi.eth/proposal/0x54da1c4607e67aac0b74bc8b1f9f510d832e14a56c50a0432cb755151f790dec)
 - **Proposal**: [Prime Technical Scope](https://forum.skyeco.com/t/december-3-2026-proposed-changes-to-spark-for-upcoming-spell/28472/9)
 
-If this executive proposal passes, then the Spark proxy spell will transfer **5 million USDS** from the [Spark SubProxy](https://etherscan.io/address/0x3300f198988e4C9C63F75dF86De36421f06af8c4) to the [Spark Assets Foundation](https://etherscan.io/address/0x46dce51a3f4cbEa91F3A1BBD48Ca5079397d5847) to fund a strategic investment.
+If this executive proposal passes, then the Spark proxy spell will transfer **5 million USDS** from the [Spark SubProxy](https://etherscan.io/address/0x3300f198988e4C9C63F75dF86De36421f06af8c4) to the [Spark Long-Term Treasury Multisig](https://etherscan.io/address/0x46dce51a3f4cbEa91F3A1BBD48Ca5079397d5847) to fund a Spark Assets Foundation strategic investment.
 
 ##### [Ethereum] Spark Savings - Increase LayerZero Rate Limit for USDT Sent from the Ethereum spUSDT DPAU to X Layer
 
 - **Authorization**: [Spark Snapshot Poll](https://snapshot.box/#/s:sparkfi.eth/proposal/0xe5ce326652237b01330131d3b5ef2dd682c5be506a59a63474a3af053969c2df)
 - **Proposal**: [Prime Technical Scope](https://forum.skyeco.com/t/december-3-2026-proposed-changes-to-spark-for-upcoming-spell/28472/2#p-108057-proposed-actions-11)
 
-If this executive proposal passes, then the Spark proxy spell will increase the LayerZero rate limit fo rUSDT sent from the Ethereum spUSDT DPAU to X Layer through the following action:
+If this executive proposal passes, then the Spark proxy spell will increase the LayerZero rate limit for USDT sent from the Ethereum spUSDT DPAU to X Layer through the following action:
 
 - Raise the spUSDT PAU LayerZero limit to X Layer by calling:
   - `SPUSDT_PAU_RATE_LIMITS.setRateLimitData(getTransferRateLimitKey(Ethereum.USDT_OFT, USDT_OFT.peers(30274), 30274, USDT), 10_000_000e6, 100_000_000e6 / 1 days)`
@@ -443,7 +444,7 @@ If this executive proposal passes, then the Spark proxy spell will increase the 
 
 The Pull Request for the Osero proxy spell can be viewed [here](https://github.com/osero-io/osero-spells/pull/10).
 
-#### [Ethereum] Enable USDS transfers to the Test NFAT Facility ALM Proxy
+##### [Ethereum] Enable USDS transfers to the Test NFAT Facility ALM Proxy
 
 - **Authorization**: [Governance Poll ID 1659](https://vote.sky.money/polling/QmcSj3Aa)
 - **Proposal**: [Prime Technical Scope](https://forum.skyeco.com/t/december-3-2026-proposed-changes-to-osero-for-upcoming-spell/28433)
@@ -456,7 +457,7 @@ If this executive proposal passes, then the Osero proxy spell will enable USDS t
   - `maxAmount`: **1 million USDS**
   - `slope`: **1 million USDS/day**
 
-#### [Ethereum] Onboard the Test NFAT Facility
+##### [Ethereum] Onboard the Test NFAT Facility
 
 - **Authorization**: [Governance Poll ID 1659](https://vote.sky.money/polling/QmcSj3Aa)
 - **Proposal**: [Prime Technical Scope](https://forum.skyeco.com/t/december-3-2026-proposed-changes-to-osero-for-upcoming-spell/28433)
@@ -471,7 +472,7 @@ If this executive proposal passes, then the Osero proxy spell will onboard the T
 - Set the withdraw rate limit for the Test NFAT Facility to:
   - `maxAmount`: **Unlimited**
 - Set the collect rate limit for the Test NFAT Facility to:
-  - `maxAmount`: unlimited
+  - `maxAmount`: **Unlimited**
 
 ## Review
 
