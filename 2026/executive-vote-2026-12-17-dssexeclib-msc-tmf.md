@@ -82,7 +82,7 @@ If this executive proposal passes, then the Monthly Settlement Cycle for Novembe
 If this executive proposal passes, then the Treasury Management Function will be executed through the following actions:
 
 - Transfer **4,055,326 USDS** from the Surplus Buffer to the [Core Council Buffer](https://etherscan.io/address/0x210CFcF53d1f9648C1c4dcaEE677f0Cb06914364). This combines **2,027,663 USDS** allocated to the Core Council and **2,027,663 USDS** allocated to the Fortification Foundation.
-- Burn **134,890,680 SKY** from the [Pause Proxy](https://etherscan.io/address/0xBE8E3e3618f7474F8cB1d074A26afFef007E98FB) balance.
+- Burn **134,890,680 SKY** from the [Pause Proxy](https://etherscan.io/address/0xBE8E3e3618f7474F8cB1d074A26afFef007E98FB) balance. This includes SKY acquired through both the regular Smart Burn Engine buybacks allocated to burning and the additional buybacks conducted in November 2026.
 - Update the LSSKY->SKY farm vest by calling [`TreasuryFundedFarmingInit.updateFarmVest()`](https://github.com/sky-ecosystem/endgame-toolkit/blob/master/script/dependencies/treasury-funded-farms/TreasuryFundedFarmingInit.sol#L128) with the following parameters:
   - `dist`: [`0x675671A8756dDb69F7254AFB030865388Ef699Ee`](https://etherscan.io/address/0x675671A8756dDb69F7254AFB030865388Ef699Ee)
   - `vestTot`: **146,313,119 SKY**
