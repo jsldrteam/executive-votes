@@ -114,7 +114,7 @@ Approximately **50.3 million USDS** in Genesis Capital is expected to be returne
 
 If this executive proposal passes, then the following parameters of `STUSDS_RATE_SETTER` will be updated:
 
-- Decrease `tau` by 43,200 seconds, from 57,600 seconds (16 hours) to **14,400 seconds (4 hours)**.
+- Decrease [`tau`](https://sky-atlas.io/#4f82fc17-4bcc-4623-b09b-b495c43b06f7) by 43,200 seconds, from 57,600 seconds (16 hours) to **14,400 seconds (4 hours)**.
 - Increase [`stepStrBps` (`StUsdsRateSetter.strCfg.step`)](https://sky-atlas.io/#91152a4b-6f97-4b8a-831a-0f85c16a78ab) by 2,000 basis points, from 500 basis points to **2,500 basis points**.
 - Increase [`stepDutyBps` (`StUsdsRateSetter.dutyCfg.step`)](https://sky-atlas.io/#91152a4b-6f97-4b8a-831a-0f85c16a78ab) by 2,000 basis points, from 500 basis points to **2,500 basis points**.
 
