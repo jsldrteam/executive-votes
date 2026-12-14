@@ -155,7 +155,7 @@ This migration will segregate the assets backing spUSDC deposits from Sky-alloca
 
 The following actions will be taken:
 
-- Enable the `SPARK_VAULT_FACET` and `TRANSFER_ASSET_FACET` integrations on the spUSDC DPAU Controller.
+- Enable the Spark Vault and Transfer Asset integrations on the spUSDC DPAU Controller.
 - Grant `TAKER_ROLE` on spUSDC to the spUSDC DPAU ALM Proxy and revoke the role from the SLL ALM Proxy.
 - Grant `SETTER_ROLE` on spUSDC to the Spark Vaults Administered Agent and revoke the role from the SLL ALM Proxy Freezable.
 - Grant `ALLOCATOR_ROLE` on the spUSDC DPAU to the Spark Vaults Administered Agent and revoke the role from the existing spUSDC Administered Agent.
