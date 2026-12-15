@@ -261,7 +261,7 @@ If this executive proposal passes, then the Spark proxy spell will modify the fo
     - `maxAmount`: **50 million USDC**
     - `slope`: **500 million USDC per day**
 
-**Base**
+###### Base
 
 - Spark Liquidity Layer:
   - PSM3 USDC withdrawal rate limit (`LIMIT_PSM_WITHDRAW`):
