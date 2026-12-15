@@ -446,7 +446,7 @@ If this executive proposal passes, then the Grove proxy spell will update the fo
 
 These changes will decrease the `slope` of both rate limits by 90%, from 100 million to 10 million units of the respective asset per day, to reduce Grove's exposure to Uniswap v3 swaps.
 
-The rate limits associated with the Uniswap v3 AUSD/USDC LP Instance and the Grove Diamond PAU Uniswap v3 AUSD/USDC Instance will remain unchanged.
+The rate limits associated with the Uniswap v3 AUSD/USDC LP Instance and the Grove Diamond PAU Uniswap v3 AUSD/USDC Instance will remain unchanged by this proxy spell.
 
 ---
 
