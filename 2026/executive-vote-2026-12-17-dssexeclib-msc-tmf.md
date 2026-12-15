@@ -16,7 +16,7 @@ If you are new to voting in the Sky Protocol, please see the [voting guide](http
 
 If this executive proposal passes, the following **actions** will occur within the Sky Protocol:
 
-- The Core Spell will use DssExecLib v0.1.0 and authorize the USDS Join on the Vat.
+- The Core Spell will use DssExecLib v0.1.0 and authorize the UsdsJoin on the Vat.
 - The Monthly Settlement Cycle for November 2026 will be executed.
 - The Treasury Management Function will be executed, including the transfer to the Core Council Buffer, burning SKY from the Pause Proxy balance, updating LSSKY->SKY staking rewards, and shortening the Smart Burn Engine and LSSKY->USDS rewards cycles.
 - Approximately 50.3 million USDS in Genesis Capital held by non-allocating agents will be returned to the Surplus Buffer.
