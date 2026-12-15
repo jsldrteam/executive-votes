@@ -110,7 +110,7 @@ Approximately **50.3 million USDS**, including Genesis Capital, is expected to b
 
 ### Update stUSDS BEAM Rate Setter Parameters
 
-- **Authorization**: [Governance Poll 1665](https://vote.sky.money/polling/QmcDY2uP)
+- **Authorization**: [Governance Poll ID 1665](https://vote.sky.money/polling/QmcDY2uP)
 - **Proposal**: [stUSDS BEAM Rate Setter Configuration](https://forum.skyeco.com/t/stusds-beam-rate-setter-configuration/27161/101)
 
 If this executive proposal passes, then the following parameters of [`STUSDS_RATE_SETTER`](https://etherscan.io/address/0x30784615252B13E1DbE2bDf598627eaC297Bf4C5) will be updated:
