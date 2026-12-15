@@ -321,7 +321,7 @@ If this executive proposal passes, then the Spark proxy spell will onboard the [
 
 If this executive proposal passes, then the Spark proxy spell will add the following stablecoin Borrow Cap Automator configurations and update the existing non-stablecoin Supply and Borrow Cap Automator configurations on SparkLend.
 
-**Stablecoin Borrow Cap Automator Configurations**
+###### Stablecoin Borrow Cap Automator Configurations
 
 - USDC:
   - `max`: **Maximum supported borrow cap (`MAX_VALID_BORROW_CAP`)**
