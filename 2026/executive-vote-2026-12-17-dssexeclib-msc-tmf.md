@@ -112,7 +112,7 @@ Approximately **50.3 million USDS**, including Genesis Capital, is expected to b
 - **Authorization**: [Governance Poll 1665](https://vote.sky.money/polling/QmcDY2uP)
 - **Proposal**: [stUSDS BEAM Rate Setter Configuration](https://forum.skyeco.com/t/stusds-beam-rate-setter-configuration/27161/101)
 
-If this executive proposal passes, then the following parameters of `STUSDS_RATE_SETTER` will be updated:
+If this executive proposal passes, then the following parameters of [`STUSDS_RATE_SETTER`](https://etherscan.io/address/0x30784615252B13E1DbE2bDf598627eaC297Bf4C5) will be updated:
 
 - Decrease [`tau`](https://sky-atlas.io/#4f82fc17-4bcc-4623-b09b-b495c43b06f7) by 43,200 seconds, from 57,600 seconds (16 hours) to **14,400 seconds (4 hours)**.
 - Increase [`stepStrBps` (`StUsdsRateSetter.strCfg.step`)](https://sky-atlas.io/#91152a4b-6f97-4b8a-831a-0f85c16a78ab) by 2,000 basis points, from 500 basis points to **2,500 basis points**.
