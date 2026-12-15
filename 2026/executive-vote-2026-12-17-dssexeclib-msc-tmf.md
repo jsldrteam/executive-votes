@@ -99,10 +99,10 @@ If this executive proposal passes, then the Treasury Management Function will be
 
 If this executive proposal passes, then [`SUBPROXY_METHODS`](https://etherscan.io/address/0x5162489F4FEa651b76c75193387d08aAAC9CB52C) will be used to transfer the complete USDS balances held by the following SubProxies to [`MCD_BLOW2`](https://etherscan.io/address/0x81EFc7Dd25241acd8E5620F177E42F4857A02B79):
 
-- [`CCEA1_SUBPROXY`](https://etherscan.io/address/0x64a2b7CfA832fE83BE6a7C1a67521B350519B9c1).
-- [`AMATSU_SUBPROXY`](https://etherscan.io/address/0xF33B14329e7115dD0B40DBb2985E1A0Df10E3fAa).
-- [`OZONE_SUBPROXY`](https://etherscan.io/address/0x9FE628BFc33f0352Bb1f93168881a9Ef93C8d2CF).
-- [`KEEL_SUBPROXY`](https://etherscan.io/address/0x355CD90Ecb1b409Fdf8b64c4473C3B858dA2c310).
+- [`CCEA1_SUBPROXY`](https://etherscan.io/address/0x64a2b7CfA832fE83BE6a7C1a67521B350519B9c1)
+- [`AMATSU_SUBPROXY`](https://etherscan.io/address/0xF33B14329e7115dD0B40DBb2985E1A0Df10E3fAa)
+- [`OZONE_SUBPROXY`](https://etherscan.io/address/0x9FE628BFc33f0352Bb1f93168881a9Ef93C8d2CF)
+- [`KEEL_SUBPROXY`](https://etherscan.io/address/0x355CD90Ecb1b409Fdf8b64c4473C3B858dA2c310)
 
 The `blow` function on `MCD_BLOW2` will then be called to add the transferred funds to the Surplus Buffer.
 
