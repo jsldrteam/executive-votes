@@ -42,7 +42,7 @@ If this executive proposal does not pass within 30 days, then it will expire and
 - **Authorization**: [Core Facilitator Approval](https://forum.skyeco.com/t/technical-scope-of-the-dssexeclib-v0-1-0-upgrade/28428/5)
 - **Proposal**: [Technical Scope](https://forum.skyeco.com/t/technical-scope-of-the-dssexeclib-v0-1-0-upgrade/28428)
 
-If this executive proposal passes, then the Core Spell will use [DssExecLib v0.1.0](https://etherscan.io/address/0x99933a7b2982Ea2ad3d7e9027Cd034197aA562C2) and authorize the UsdsJoin on the Vat by calling `DssExecLib.delegateVat(DssExecLib.usdsJoin())`.
+If this executive proposal passes, then the Core Spell will use [DssExecLib v0.1.0](https://etherscan.io/address/0x99933a7b2982Ea2ad3d7e9027Cd034197aA562C2). The spell will also make a one-time call to `DssExecLib.delegateVat(DssExecLib.usdsJoin())`, which permits [`USDS_JOIN`](https://etherscan.io/address/0x3C0f895007CA717Aa01c8693e59DF1e8C3777FEB) to move the [Pause Proxy](https://etherscan.io/address/0xBE8E3e3618f7474F8cB1d074A26afFef007E98FB)'s internal balance in [`MCD_VAT`](https://etherscan.io/address/0x35D1b3F3D7966A1DFe207aa4514C12a259A0492B). This permission is required for the library to send USDS payments directly from the Surplus Buffer and does not need to be repeated in future spells.
 
 ### Monthly Settlement Cycle for November 2026
 
