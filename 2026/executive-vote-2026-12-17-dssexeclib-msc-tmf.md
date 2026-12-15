@@ -126,7 +126,7 @@ The remaining stUSDS BEAM parameters (`minStrBps`, `minDutyBps`, `maxStrBps`, `m
 
 If this executive proposal passes, then the Safe Harbor Agreement will be updated to include the following account on **Ethereum Mainnet** (`eip155:1`):
 
-- DssExecLib v0.1.0 (scope `0`): [`0x99933a7b2982Ea2ad3d7e9027Cd034197aA562C2`](https://etherscan.io/address/0x99933a7b2982Ea2ad3d7e9027Cd034197aA562C2).
+- DssExecLib v0.1.0: [`0x99933a7b2982Ea2ad3d7e9027Cd034197aA562C2`](https://etherscan.io/address/0x99933a7b2982Ea2ad3d7e9027Cd034197aA562C2)
 
 ### Prime Agent Proxy Spells
 
