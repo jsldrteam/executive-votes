@@ -94,7 +94,7 @@ If this executive proposal passes, then the Treasury Management Function will be
 ### Return Non-Allocating Agent Genesis Capital to the Surplus Buffer
 
 - **Authorization**: [Governance Poll](https://vote.sky.money/polling/QmXWrfz5)
-- **Proposal**: [Atlas Edit Weekly Cycle Proposal — Week of December 14, 2026](https://forum.skyeco.com/t/atlas-edit-weekly-cycle-proposal-week-of-2026-12-14/28602)
+- **Proposal**: [Atlas Edit Weekly Cycle Proposal - Week Of 2026-12-14](https://forum.skyeco.com/t/atlas-edit-weekly-cycle-proposal-week-of-2026-12-14/28602)
 
 If this executive proposal passes, then [`SUBPROXY_METHODS`](https://etherscan.io/address/0x5162489F4FEa651b76c75193387d08aAAC9CB52C) will be used to transfer the complete USDS balances held by the following SubProxies to [`MCD_BLOW2`](https://etherscan.io/address/0x81EFc7Dd25241acd8E5620F177E42F4857A02B79):
 
