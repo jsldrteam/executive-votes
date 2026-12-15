@@ -105,7 +105,7 @@ If this executive proposal passes, then [`SUBPROXY_METHODS`](https://etherscan.i
 
 The `blow` function on `MCD_BLOW2` will then be called to add the transferred funds to the Surplus Buffer.
 
-Approximately **50.3 million USDS** in Genesis Capital is expected to be returned to the Surplus Buffer through these transfers. The exact amount transferred from each SubProxy will depend on its USDS balance at the time of execution.
+Approximately **50.3 million USDS**, including Genesis Capital, is expected to be returned to the Surplus Buffer through these transfers. The exact amount transferred from each SubProxy will depend on its USDS balance at the time of execution.
 
 ### Update stUSDS BEAM Rate Setter Parameters
 
