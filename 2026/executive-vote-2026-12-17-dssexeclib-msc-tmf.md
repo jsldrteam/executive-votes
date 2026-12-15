@@ -229,7 +229,7 @@ If this executive proposal passes, then the Spark proxy spell will increase the 
 - **Authorization**: [Spark Snapshot Poll](https://snapshot.org/#/s:sparkfi.eth/proposal/0xc848da9724b9d9b50d45c19b4318a7ae3d93df11d98582a01816c1e941d4d110)
 - **Proposal**: [Prime Technical Scope](https://forum.skyeco.com/t/december-17-2026-proposed-changes-to-spark-for-upcoming-spell/28579)
 
-If this executive proposal passes, then the Spark proxy spell will enable the X Layer spUSDT ALM Proxy to deposit into the [Spark Blue Chip USDT0 Morpho Vault](https://web3.okx.com/explorer/x-layer/address/0x30382798803c8911828c6c08d62b03267ED5Cfce) with the following [rate limits](https://sky-atlas.io/#8efb0a11-b798-48eb-af19-f65b38f039b5) and maximum exchange rate:
+If this executive proposal passes, then the Spark proxy spell will enable the X Layer spUSDT ALM Proxy to deposit into the [Spark Blue Chip USDT0 Morpho Vault](https://web3.okx.com/explorer/x-layer/evm/address/0x30382798803c8911828c6c08d62b03267ED5Cfce) with the following [rate limits](https://sky-atlas.io/#8efb0a11-b798-48eb-af19-f65b38f039b5) and maximum exchange rate:
 
 - Deposit rate limit (`LIMIT_4626_DEPOSIT`):
   - `maxAmount`: **10 million USDT0**
