@@ -412,7 +412,7 @@ If this executive proposal passes, then the Spark proxy spell will transfer the 
 - **865,000 USDS** to the [Spark Foundation Multisig](https://etherscan.io/address/0x92e4629a4510AF5819d7D1601464C233599fF5ec).
 - **45,000 USDS** to the [Spark Assets Foundation Multisig](https://etherscan.io/address/0xEabCb8C0346Ac072437362f1692706BA5768A911).
 
-##### [Ethereum] Spark Treasury - Burn SPK Bought Back With Spark Revenue
+##### [Ethereum] Spark Treasury - Burn SPK Bought Back with Spark Revenue
 
 - **Authorization**: [Spark Snapshot Poll](https://snapshot.org/#/s:sparkfi.eth/proposal/0xf3ab62d405c6dd910e89f6b30d8c863ca2a3974d0c6b44326a4e1992a47a34f7)
 - **Proposal**: [Prime Technical Scope](https://forum.skyeco.com/t/december-17-2026-proposed-changes-to-spark-for-upcoming-spell/28579)
