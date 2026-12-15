@@ -277,7 +277,7 @@ If this executive proposal passes, then the Spark proxy spell will modify the fo
     - `maxAmount`: **50 million USDC**
     - `slope`: **500 million USDC per day**
 
-**X Layer**
+###### X Layer
 
 - spUSDC DPAU:
   - CCTP V2 USDC transfer rate limit to Ethereum (`cctp_getToDomainRateLimitKey`, Circle domain `0`):
