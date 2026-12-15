@@ -426,7 +426,7 @@ The Pull Request for the Grove proxy spell can be viewed [here](https://github.c
 
 ##### [Ethereum] Grove Treasury - Transfer 800,000 USDS to the Grove Foundation Multisig for December 2026
 
-- **Authorization**: [Governance Poll 1663](https://vote.sky.money/polling/QmdVBgE4)
+- **Authorization**: [Governance Poll ID 1663](https://vote.sky.money/polling/QmdVBgE4)
 - **Proposal**: [Prime Technical Scope](https://forum.skyeco.com/t/december-17-2026-proposed-changes-to-grove-for-upcoming-spell/28566)
 
 If this executive proposal passes, then the Grove proxy spell will transfer **800,000 USDS** from the [Grove SubProxy](https://etherscan.io/address/0x1369f7b2b38c76B6478c0f0E66D94923421891Ba) to the [Grove Foundation Multisig](https://etherscan.io/address/0xE3EC4CC359E68c9dCE15Bf667b1aD37Df54a5a42) for December 2026 operating expenses.
