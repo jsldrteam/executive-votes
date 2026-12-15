@@ -246,7 +246,7 @@ If this executive proposal passes, then the Spark proxy spell will enable the X 
 
 If this executive proposal passes, then the Spark proxy spell will modify the following [rate limits](https://sky-atlas.io/#8efb0a11-b798-48eb-af19-f65b38f039b5) on the Spark Liquidity Layer and Diamond PAUs to facilitate risk-reducing withdrawals and increase the capacity of routes used to fund Spark Savings withdrawals.
 
-**Ethereum**
+###### Ethereum
 
 - Spark Liquidity Layer:
   - Uniswap v4 PYUSD/USDS pool withdrawal rate limit (`LIMIT_UNISWAP_V4_WITHDRAW`):
