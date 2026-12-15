@@ -348,7 +348,7 @@ If this executive proposal passes, then the Spark proxy spell will add the follo
   - `gap`: **25 million USDS**
   - `increaseCooldown`: **15 minutes**
 
-**Non-Stablecoin Cap Automator Configurations**
+###### Non-Stablecoin Cap Automator Configurations
 
 - WETH:
   - Supply Cap Automator:
