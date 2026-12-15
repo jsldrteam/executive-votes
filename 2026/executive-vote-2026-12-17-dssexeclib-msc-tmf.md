@@ -93,7 +93,7 @@ If this executive proposal passes, then the Treasury Management Function will be
 
 ### Return Non-Allocating Agent Genesis Capital to the Surplus Buffer
 
-- **Authorization**: [Governance Poll](https://vote.sky.money/polling/QmXWrfz5)
+- **Authorization**: [Governance Poll 1664](https://vote.sky.money/polling/QmXWrfz5)
 - **Proposal**: [Atlas Edit Weekly Cycle Proposal - Week Of 2026-12-14](https://forum.skyeco.com/t/atlas-edit-weekly-cycle-proposal-week-of-2026-12-14/28602)
 
 If this executive proposal passes, then [`SUBPROXY_METHODS`](https://etherscan.io/address/0x5162489F4FEa651b76c75193387d08aAAC9CB52C) will be used to transfer the complete USDS balances held by the following SubProxies to [`MCD_BLOW2`](https://etherscan.io/address/0x81EFc7Dd25241acd8E5620F177E42F4857A02B79):
@@ -109,7 +109,7 @@ Approximately **50.3 million USDS** in Genesis Capital is expected to be returne
 
 ### Update stUSDS BEAM Rate Setter Parameters
 
-- **Authorization**: [Governance Poll](https://vote.sky.money/polling/QmcDY2uP)
+- **Authorization**: [Governance Poll 1665](https://vote.sky.money/polling/QmcDY2uP)
 - **Proposal**: [stUSDS BEAM Rate Setter Configuration](https://forum.skyeco.com/t/stusds-beam-rate-setter-configuration/27161/101)
 
 If this executive proposal passes, then the following parameters of `STUSDS_RATE_SETTER` will be updated:
@@ -404,7 +404,7 @@ If this executive proposal passes, then the Spark proxy spell will claim all acc
 
 ##### [Ethereum] Spark Treasury - Transfer January 2027 Grants to the Spark Foundation and Spark Assets Foundation
 
-- **Authorization**: [Governance Poll](https://vote.sky.money/polling/QmdVBgE4)
+- **Authorization**: [Governance Poll 1663](https://vote.sky.money/polling/QmdVBgE4)
 - **Proposal**: [Prime Technical Scope](https://forum.skyeco.com/t/december-17-2026-proposed-changes-to-spark-for-upcoming-spell/28579)
 
 If this executive proposal passes, then the Spark proxy spell will transfer the following grants for January 2027 from the [Spark SubProxy](https://etherscan.io/address/0x3300f198988e4C9C63F75dF86De36421f06af8c4):
@@ -425,7 +425,7 @@ The Pull Request for the Grove proxy spell can be viewed [here](https://github.c
 
 ##### [Ethereum] Grove Treasury - Transfer 800,000 USDS to the Grove Foundation Multisig for December 2026
 
-- **Authorization**: [Governance Poll](https://vote.sky.money/polling/QmdVBgE4)
+- **Authorization**: [Governance Poll 1663](https://vote.sky.money/polling/QmdVBgE4)
 - **Proposal**: [Prime Technical Scope](https://forum.skyeco.com/t/december-17-2026-proposed-changes-to-grove-for-upcoming-spell/28566)
 
 If this executive proposal passes, then the Grove proxy spell will transfer **800,000 USDS** from the [Grove SubProxy](https://etherscan.io/address/0x1369f7b2b38c76B6478c0f0E66D94923421891Ba) to the [Grove Foundation Multisig](https://etherscan.io/address/0xE3EC4CC359E68c9dCE15Bf667b1aD37Df54a5a42) for December 2026 operating expenses.
