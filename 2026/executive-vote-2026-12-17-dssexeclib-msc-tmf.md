@@ -41,7 +41,7 @@ If this executive proposal does not pass within 30 days, then it will expire and
 - **Authorization**: [Core Facilitator Approval](https://forum.skyeco.com/t/technical-scope-of-the-dssexeclib-v0-1-0-upgrade/28428/5)
 - **Proposal**: [Technical Scope](https://forum.skyeco.com/t/technical-scope-of-the-dssexeclib-v0-1-0-upgrade/28428)
 
-If this executive proposal passes, then the Core Spell will use [DssExecLib v0.1.0](https://etherscan.io/address/0x99933a7b2982Ea2ad3d7e9027Cd034197aA562C2) and authorize the USDS Join on the Vat by calling `DssExecLib.delegateVat(DssExecLib.usdsJoin())`.
+If this executive proposal passes, then the Core Spell will use [DssExecLib v0.1.0](https://etherscan.io/address/0x99933a7b2982Ea2ad3d7e9027Cd034197aA562C2) and authorize the UsdsJoin on the Vat by calling `DssExecLib.delegateVat(DssExecLib.usdsJoin())`.
 
 ### Monthly Settlement Cycle for November 2026
 
