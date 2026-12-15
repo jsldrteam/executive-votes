@@ -212,7 +212,7 @@ If this executive proposal passes, then the Spark proxy spell will increase the 
     - `maxAmount`: **25 million USDT**
     - `slope`: **200 million USDT per day**
 
-**Arbitrum**
+###### Arbitrum
 
 - spUSDT DPAU:
   - spUSDT take rate limit (`sparkVault_getTakeRateLimitKey`):
