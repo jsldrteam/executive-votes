@@ -267,7 +267,7 @@ If this executive proposal passes, then the Spark proxy spell will modify the fo
   - PSM3 USDC withdrawal rate limit (`LIMIT_PSM_WITHDRAW`):
     - `maxAmount`: **Unlimited**
 
-**Arbitrum**
+###### Arbitrum
 
 - Spark Liquidity Layer:
   - PSM3 USDC withdrawal rate limit (`LIMIT_PSM_WITHDRAW`):
