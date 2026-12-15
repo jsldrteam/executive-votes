@@ -4,6 +4,7 @@ summary: Upgrade DssExecLib to v0.1.0 and authorize UsdsJoin on the Vat, execute
 date: 2026-12-17T00:00:00.000Z
 address: "$spell_address"
 ---
+
 # [Executive Proposal] Upgrade DssExecLib to v0.1.0, Monthly Settlement Cycle for November 2026, Treasury Management Function Execution, Genesis Capital Return, stUSDS BEAM Parameter Updates, Safe Harbor Agreement Update, Prime Agent Proxy Spells - December 17, 2026
 
 The Core Facilitator, Dewiz, and Sidestream have placed an executive proposal into the voting system. SKY holders should vote for this proposal if they support the following alterations to the Sky Protocol.
