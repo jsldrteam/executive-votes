@@ -184,7 +184,7 @@ The following rate limits on the existing Spark Liquidity Layer will be disabled
 
 If this executive proposal passes, then the Spark proxy spell will increase the following spUSDT-related [rate limits](https://sky-atlas.io/#8efb0a11-b798-48eb-af19-f65b38f039b5) to increase the capacity available to process Spark Savings withdrawals without requiring additional idle USDT balances.
 
-**Ethereum**
+###### Ethereum
 
 - Spark Liquidity Layer DPAU:
   - USDS-to-USDT swap initiation rate limit (`getInitiateSwapRateLimitKey`):
