@@ -405,7 +405,7 @@ If this executive proposal passes, then the Spark proxy spell will claim all acc
 
 ##### [Ethereum] Spark Treasury - Transfer January 2027 Grants to the Spark Foundation and Spark Assets Foundation
 
-- **Authorization**: [Governance Poll 1663](https://vote.sky.money/polling/QmdVBgE4)
+- **Authorization**: [Governance Poll ID 1663](https://vote.sky.money/polling/QmdVBgE4)
 - **Proposal**: [Prime Technical Scope](https://forum.skyeco.com/t/december-17-2026-proposed-changes-to-spark-for-upcoming-spell/28579)
 
 If this executive proposal passes, then the Spark proxy spell will transfer the following grants for January 2027 from the [Spark SubProxy](https://etherscan.io/address/0x3300f198988e4C9C63F75dF86De36421f06af8c4):
